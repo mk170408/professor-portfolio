@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23F72585%27/%3E%3Ctext x=%2750%25%27 y=%2754%25%27 dominant-baseline=%27middle%27 text-anchor=%27middle%27 fill=%27white%27 font-family=%27Georgia,serif%27 font-weight=%27700%27 font-size=%2728%27%3EAS%3C/text%3E%3C/svg%3E">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Dr. Ananya Sharma — Professor Portfolio</title>
+  <meta name="description" content="Academic event gallery featuring conferences, workshops, guest lectures, student interactions, and campus highlights.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-loader-bar" aria-hidden="true"></div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-xl fixed-top academic-navbar" aria-label="Primary Navigation">
+    <div class="container">
+      <a class="navbar-brand-custom" href="index.html">
+        <span class="brand-monogram">AS</span>
+        <span class="brand-text-wrap">
+          <span class="brand-name">Dr. Ananya Sharma</span>
+          <span class="brand-sub">Computer Engineering</span>
+        </span>
+      </a>
+      <button class="navbar-toggler navbar-toggler-custom" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list fs-4"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-xl-center gap-xl-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="journey.html">Academic Journey</a></li>
+          <li class="nav-item"><a class="nav-link" href="research.html">Research</a></li>
+          <li class="nav-item"><a class="nav-link" href="achievements.html">Achievements</a></li>
+          <li class="nav-item"><a class="nav-link" href="teaching.html">Teaching &amp; Activities</a></li>
+          <li class="nav-item"><a class="nav-link active" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Page Header -->
+    <header class="page-header">
+      <div class="hero-ambient-glow" aria-hidden="true"></div>
+      <div class="container position-relative">
+        <div class="breadcrumb-custom">
+          <a href="index.html">Home</a> <span>/</span> <span>Gallery</span>
+        </div>
+        <h1>Academic Moments &amp; Events</h1>
+        <p>
+          Highlights from international conferences, faculty workshops, guest lectures, student mentoring, and campus life. Click any photograph to open the lightbox.
+        </p>
+      </div>
+    </header>
+
+    <!-- Gallery Section -->
+    <section class="section-pad section-soft">
+      <div class="container">
+        <!-- Category Filters -->
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-5 reveal">
+          <div>
+            <span class="section-kicker">Visual Archive</span>
+            <h2 class="section-heading mb-0">Event Photographs</h2>
+          </div>
+          <div id="galleryFilters" class="filter-bar" role="group" aria-label="Filter gallery by event type">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="conference">Conferences</button>
+            <button type="button" class="filter-btn" data-filter="workshop">Workshops</button>
+            <button type="button" class="filter-btn" data-filter="lecture">Guest Lectures</button>
+            <button type="button" class="filter-btn" data-filter="students">Student Interactions</button>
+            <button type="button" class="filter-btn" data-filter="campus">Campus &amp; Awards</button>
+          </div>
+        </div>
+
+        <!-- Responsive Image Grid -->
+        <div id="galleryGrid" class="row g-4">
+          <div class="col-md-6 col-lg-4 gallery-item reveal" data-category="conference" data-title="International AI &amp; Edge Computing Summit" data-meta="Keynote Plenary &bull; November 2025">
+            <div class="gallery-card">
+              <img src="images/gallery-conference.jpg" alt="International AI and Edge Computing Summit keynote auditorium">
+              <span class="gallery-zoom-icon"><i class="bi bi-arrows-fullscreen"></i></span>
+              <div class="gallery-overlay">
+                <span class="font-mono-meta" style="color: var(--pink-light);">Conference</span>
+                <h3 class="h6 fw-bold mb-0">International AI &amp; Edge Computing Summit</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 gallery-item reveal" data-category="workshop" data-title="5-Day National FDP on Generative AI" data-meta="Hands-on Lab Session &bull; September 2025">
+            <div class="gallery-card">
+              <img src="images/gallery-workshop.jpg" alt="Participants collaborating at a hands-on machine learning workshop">
+              <span class="gallery-zoom-icon"><i class="bi bi-arrows-fullscreen"></i></span>
+              <div class="gallery-overlay">
+                <span class="font-mono-meta" style="color: var(--pink-light);">Workshop</span>
+                <h3 class="h6 fw-bold mb-0">5-Day National FDP on Generative AI</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 gallery-item reveal" data-category="lecture" data-title="Guest Lecture on Trustworthy Neural Systems" data-meta="Engineering Auditorium &bull; July 2025">
+            <div class="gallery-card">
+              <img src="images/gallery-lecture.jpg" alt="Guest lecture session in a modern university auditorium">
+              <span class="gallery-zoom-icon"><i class="bi bi-arrows-fullscreen"></i></span>
+              <div class="gallery-overlay">
+                <span class="font-mono-meta" style="color: var(--pink-light);">Guest Lecture</span>
+                <h3 class="h6 fw-bold mb-0">Trustworthy Neural Systems Colloquium</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 gallery-item reveal" data-category="students" data-title="Undergraduate Capstone &amp; Innovation Sprint" data-meta="Student Mentorship &bull; May 2025">
+            <div class="gallery-card">
+              <img src="images/gallery-students.jpg" alt="Engineering students collaborating on capstone project">
+              <span class="gallery-zoom-icon"><i class="bi bi-arrows-fullscreen"></i></span>
+              <div class="gallery-overlay">
+                <span class="font-mono-meta" style="color: var(--pink-light);">Student Interaction</span>
+                <h3 class="h6 fw-bold mb-0">Undergraduate Capstone &amp; Innovation Sprint</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 gallery-item reveal" data-category="students" data-title="Graduate Research Lab Review" data-meta="Intelligent Systems Lab &bull; March 2025">
+            <div class="gallery-card">
+              <img src="images/about-mentoring.jpg" alt="Professor mentoring graduate researchers in the lab">
+              <span class="gallery-zoom-icon"><i class="bi bi-arrows-fullscreen"></i></span>
+              <div class="gallery-overlay">
+                <span class="font-mono-meta" style="color: var(--pink-light);">Mentorship</span>
+                <h3 class="h6 fw-bold mb-0">Graduate Research Lab Review</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 gallery-item reveal" data-category="campus" data-title="Annual Academic Excellence Convocation" data-meta="Award Ceremony &bull; January 2025">
+            <div class="gallery-card">
+              <img src="images/gallery-award.jpg" alt="Academic excellence award ceremony stage">
+              <span class="gallery-zoom-icon"><i class="bi bi-arrows-fullscreen"></i></span>
+              <div class="gallery-overlay">
+                <span class="font-mono-meta" style="color: var(--pink-light);">Awards</span>
+                <h3 class="h6 fw-bold mb-0">Annual Academic Excellence Convocation</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 gallery-item reveal" data-category="campus" data-title="Engineering &amp; Innovation Campus" data-meta="College Activities &bull; 2024">
+            <div class="gallery-card">
+              <img src="images/gallery-campus.jpg" alt="Modern university engineering building and campus">
+              <span class="gallery-zoom-icon"><i class="bi bi-arrows-fullscreen"></i></span>
+              <div class="gallery-overlay">
+                <span class="font-mono-meta" style="color: var(--pink-light);">Campus</span>
+                <h3 class="h6 fw-bold mb-0">Engineering &amp; Innovation Campus</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Interactive Lightbox -->
+  <div id="galleryLightbox" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-label="Image Lightbox">
+    <button type="button" id="lightboxClose" class="lightbox-close-btn" aria-label="Close lightbox"><i class="bi bi-x-lg"></i></button>
+    <button type="button" id="lightboxPrev" class="lightbox-nav-btn lightbox-prev" aria-label="Previous image"><i class="bi bi-chevron-left"></i></button>
+    <button type="button" id="lightboxNext" class="lightbox-nav-btn lightbox-next" aria-label="Next image"><i class="bi bi-chevron-right"></i></button>
+
+    <div class="lightbox-content">
+      <div class="lightbox-img-wrap">
+        <img id="lightboxImage" src="" alt="">
+      </div>
+      <div class="lightbox-caption">
+        <div>
+          <h3 id="lightboxTitle" class="h5 fw-bold text-white mb-1"></h3>
+          <p id="lightboxMeta" class="small mb-0" style="color: var(--pink-light);"></p>
+        </div>
+        <span id="lightboxCounter" class="tag-pill-dark">1 / 7</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mandatory Consistent Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <span class="brand-monogram">AS</span>
+            <div>
+              <h3 class="h6 text-white mb-0 font-display fw-bold">Dr. Ananya Sharma</h3>
+              <small style="color: var(--pink-light);">Professor &bull; Computer Engineering</small>
+            </div>
+          </div>
+          <p class="small mb-3">Academic portfolio showcasing teaching philosophy, peer-reviewed research, doctoral mentorship, and institutional leadership.</p>
+          <p class="small fst-italic mb-0" style="color: rgba(167, 163, 174, 0.78);">Note: Demonstration profile with editable sample academic data.</p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="journey.html">Academic Journey</a></li>
+            <li><a href="research.html">Research</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h4 class="footer-heading">Academic Sections</h4>
+          <ul class="footer-links">
+            <li><a href="achievements.html">Awards &amp; Achievements</a></li>
+            <li><a href="teaching.html">Teaching &amp; Activities</a></li>
+            <li><a href="gallery.html">Event Gallery</a></li>
+            <li><a href="contact.html">Contact &amp; Office Hours</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h4 class="footer-heading">Contact &amp; Profiles</h4>
+          <p class="small mb-2"><i class="bi bi-geo-alt me-2" style="color: var(--pink-rose);"></i>Dept. of Computer Engineering, Pune</p>
+          <p class="small mb-3"><i class="bi bi-envelope me-2" style="color: var(--pink-rose);"></i>ananya.sharma@dypcoe-demo.edu.in</p>
+          <div class="d-flex gap-2">
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://scholar.google.com/" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Google Scholar"><i class="bi bi-mortarboard"></i></a>
+            <a href="https://orcid.org/" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="ORCID"><i class="bi bi-journal-bookmark"></i></a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Dr. Ananya Sharma. All rights reserved.</div>
+        <div>
+          <a href="https://dypcoeiincubationcentre.com/" target="_blank" rel="noopener noreferrer" class="incubation-credit">
+            Designed by Incubation Center DYP
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
